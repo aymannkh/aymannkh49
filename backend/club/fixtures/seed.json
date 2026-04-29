@@ -1,0 +1,352 @@
+[
+  {
+    "model": "club.coach",
+    "pk": 1,
+    "fields": {
+      "name": "Coach Lina",
+      "specialty": "Cardio & HIIT",
+      "weekly_load": "21 seances/semaine"
+    }
+  },
+  {
+    "model": "club.coach",
+    "pk": 2,
+    "fields": {
+      "name": "Coach Salma",
+      "specialty": "Yoga & Mobilite",
+      "weekly_load": "15 seances/semaine"
+    }
+  },
+  {
+    "model": "club.coach",
+    "pk": 3,
+    "fields": {
+      "name": "Coach Zakaria",
+      "specialty": "Force & Cross Training",
+      "weekly_load": "18 seances/semaine"
+    }
+  },
+  {
+    "model": "club.subscriptionplan",
+    "pk": 1,
+    "fields": {
+      "title": "Standard",
+      "price": 299,
+      "perks": "Salle + acces libre",
+      "members_count": 104
+    }
+  },
+  {
+    "model": "club.subscriptionplan",
+    "pk": 2,
+    "fields": {
+      "title": "Premium",
+      "price": 499,
+      "perks": "Salle + cours + suivi coach",
+      "members_count": 86
+    }
+  },
+  {
+    "model": "club.subscriptionplan",
+    "pk": 3,
+    "fields": {
+      "title": "Elite",
+      "price": 899,
+      "perks": "Acces total + nutrition + IA",
+      "members_count": 32
+    }
+  },
+  {
+    "model": "club.clublocation",
+    "pk": 1,
+    "fields": {
+      "city": "Ain Sebaa",
+      "address": "Boulevard Chefchaouni, Casablanca",
+      "hours": "6h - 23h",
+      "is_open_all_week": true,
+      "has_multi_club_access": true
+    }
+  },
+  {
+    "model": "club.clublocation",
+    "pk": 2,
+    "fields": {
+      "city": "Casablanca Racine",
+      "address": "Boulevard d Anfa, Casablanca",
+      "hours": "6h - 23h",
+      "is_open_all_week": true,
+      "has_multi_club_access": true
+    }
+  },
+  {
+    "model": "club.clublocation",
+    "pk": 3,
+    "fields": {
+      "city": "Rabat Arribat Center",
+      "address": "Avenue Annakhil, Rabat",
+      "hours": "6h - 23h",
+      "is_open_all_week": true,
+      "has_multi_club_access": true
+    }
+  },
+  {
+    "model": "club.challenge",
+    "pk": 1,
+    "fields": {
+      "title": "Transformation 30 jours",
+      "category": "Motivation",
+      "target": "12 seances sur 30 jours",
+      "reward": "1 bilan coaching offert",
+      "participants_count": 24,
+      "status": "Actif",
+      "period_label": "02 avr - 02 mai"
+    }
+  },
+  {
+    "model": "club.challenge",
+    "pk": 2,
+    "fields": {
+      "title": "Cardio Boost",
+      "category": "Endurance",
+      "target": "180 minutes cardio par semaine",
+      "reward": "Acces invite 1 jour",
+      "participants_count": 18,
+      "status": "Actif",
+      "period_label": "05 avr - 26 avr"
+    }
+  },
+  {
+    "model": "club.challenge",
+    "pk": 3,
+    "fields": {
+      "title": "Strength Ladder",
+      "category": "Performance",
+      "target": "4 seances force par semaine",
+      "reward": "Session recovery offerte",
+      "participants_count": 11,
+      "status": "Planifie",
+      "period_label": "10 avr - 10 mai"
+    }
+  },
+  {
+    "model": "club.offer",
+    "pk": 1,
+    "fields": {
+      "title": "Classique",
+      "price_label": "290 DHS / mois",
+      "subtitle": "Engagement 12 mois",
+      "perks": "Acces salle\nAcces multiclub\nWater Station en option",
+      "is_featured": false
+    }
+  },
+  {
+    "model": "club.offer",
+    "pk": 2,
+    "fields": {
+      "title": "Sans engagement",
+      "price_label": "340 DHS / mois",
+      "subtitle": "Flexibilite maximale",
+      "perks": "Sans engagement\nAcces Plus en option\nUsage libre 7j/7",
+      "is_featured": true
+    }
+  },
+  {
+    "model": "club.offer",
+    "pk": 3,
+    "fields": {
+      "title": "Offre jeune",
+      "price_label": "250 DHS / mois",
+      "subtitle": "Tarif adapte",
+      "perks": "Frais reduits\nEngagement 12 mois\nAcces aux activites",
+      "is_featured": false
+    }
+  },
+  {
+    "model": "club.blogpost",
+    "pk": 1,
+    "fields": {
+      "title": "Ouverture d un nouveau club",
+      "excerpt": "Un nouveau chapitre pour la communaute sportive avec un espace moderne et equipe.",
+      "cta_label": "Lire la suite",
+      "published": true,
+      "created_at": "2026-04-02T08:00:00Z"
+    }
+  },
+  {
+    "model": "club.blogpost",
+    "pk": 2,
+    "fields": {
+      "title": "Retour sur un evenement fitness",
+      "excerpt": "Revivez une edition speciale avec competitions, defis et animation communautaire.",
+      "cta_label": "Lire la suite",
+      "published": true,
+      "created_at": "2026-04-02T09:00:00Z"
+    }
+  },
+  {
+    "model": "club.blogpost",
+    "pk": 3,
+    "fields": {
+      "title": "Conseils de progression",
+      "excerpt": "Programme, recuperation et regularite: comment maintenir sa motivation sur le long terme.",
+      "cta_label": "Lire la suite",
+      "published": true,
+      "created_at": "2026-04-02T10:00:00Z"
+    }
+  },
+  {
+    "model": "club.member",
+    "pk": 1,
+    "fields": {
+      "name": "Sara El Idrissi",
+      "goal": "Perte de poids",
+      "attendance": "92%",
+      "status": "Actif",
+      "plan": 2
+    }
+  },
+  {
+    "model": "club.member",
+    "pk": 2,
+    "fields": {
+      "name": "Youssef Amrani",
+      "goal": "Prise de masse",
+      "attendance": "76%",
+      "status": "Renouvellement",
+      "plan": 1
+    }
+  },
+  {
+    "model": "club.member",
+    "pk": 3,
+    "fields": {
+      "name": "Nour Bennis",
+      "goal": "Fitness general",
+      "attendance": "88%",
+      "status": "Actif",
+      "plan": 1
+    }
+  },
+  {
+    "model": "club.member",
+    "pk": 4,
+    "fields": {
+      "name": "Hamza Tazi",
+      "goal": "Preparation competition",
+      "attendance": "95%",
+      "status": "Actif",
+      "plan": 3
+    }
+  },
+  {
+    "model": "club.payment",
+    "pk": 1,
+    "fields": {
+      "member": 1,
+      "amount": 499,
+      "method": "Carte bancaire",
+      "card_brand": "Visa",
+      "card_last4": "4582",
+      "linked_card": true,
+      "status": "Paye",
+      "created_at": "2026-04-02T09:00:00Z"
+    }
+  },
+  {
+    "model": "club.payment",
+    "pk": 2,
+    "fields": {
+      "member": 2,
+      "amount": 299,
+      "method": "Especes",
+      "card_brand": "",
+      "card_last4": "",
+      "linked_card": false,
+      "status": "En attente",
+      "created_at": "2026-04-02T10:00:00Z"
+    }
+  },
+  {
+    "model": "club.payment",
+    "pk": 3,
+    "fields": {
+      "member": 3,
+      "amount": 499,
+      "method": "Virement",
+      "card_brand": "",
+      "card_last4": "",
+      "linked_card": false,
+      "status": "Paye",
+      "created_at": "2026-04-02T10:30:00Z"
+    }
+  },
+  {
+    "model": "club.trainingclass",
+    "pk": 1,
+    "fields": {
+      "title": "HIIT Morning",
+      "coach": 1,
+      "attendees": 18,
+      "capacity": 20,
+      "time": "08:00 - 09:00"
+    }
+  },
+  {
+    "model": "club.trainingclass",
+    "pk": 2,
+    "fields": {
+      "title": "Yoga Balance",
+      "coach": 2,
+      "attendees": 12,
+      "capacity": 15,
+      "time": "10:00 - 11:00"
+    }
+  },
+  {
+    "model": "club.trainingclass",
+    "pk": 3,
+    "fields": {
+      "title": "Cross Training",
+      "coach": 3,
+      "attendees": 20,
+      "capacity": 20,
+      "time": "18:00 - 19:00"
+    }
+  },
+  {
+    "model": "club.airecommendation",
+    "pk": 1,
+    "fields": {
+      "member": 1,
+      "recommendation": "3 seances cardio + 2 renfo bas du corps + routine hydratation",
+      "confidence": "96%",
+      "created_at": "2026-04-02T11:00:00Z"
+    }
+  },
+  {
+    "model": "club.airecommendation",
+    "pk": 2,
+    "fields": {
+      "member": 4,
+      "recommendation": "Cycle force et power sur 6 semaines avec suivi recuperation",
+      "confidence": "91%",
+      "created_at": "2026-04-02T12:00:00Z"
+    }
+  },
+  {
+    "model": "club.securitylog",
+    "pk": 1,
+    "fields": {
+      "message": "Admin connecte depuis dashboard principal",
+      "created_at": "2026-04-02T09:12:00Z"
+    }
+  },
+  {
+    "model": "club.securitylog",
+    "pk": 2,
+    "fields": {
+      "message": "Receptionniste a valide 4 paiements du jour",
+      "created_at": "2026-04-02T10:04:00Z"
+    }
+  }
+]

@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PFA Sport IA</title>
+    <meta
+      name="description"
+      content="Cahier des charges interactif pour une application intelligente de gestion de club sportif."
+    />
+    <meta name="theme-color" content="#06111f" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Sora:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/app.css" />
+  </head>
+  <body>
+    <div class="pfa-site">
+      <div class="pfa-progress" id="progress"></div>
+      <div class="pfa-mouse-glow" id="mouseGlow"></div>
+      <div class="pfa-particles" id="particles" aria-hidden="true"></div>
+
+      <header class="pfa-navbar">
+        <button class="pfa-logo" type="button" data-scroll-target="top">
+          <span class="pfa-logo-mark">IA</span>
+          <span>PFA Sport IA</span>
+        </button>
+
+        <nav class="pfa-nav-links" aria-label="Sections du site">
+          <button class="pfa-nav-link is-active" type="button" data-scroll-target="projet">Projet</button>
+          <button class="pfa-nav-link" type="button" data-scroll-target="acteurs">Acteurs</button>
+          <button class="pfa-nav-link" type="button" data-scroll-target="besoins">Besoins</button>
+          <button class="pfa-nav-link" type="button" data-scroll-target="ia">IA &amp; Securite</button>
+          <button class="pfa-nav-link" type="button" data-scroll-target="tech">Architecture</button>
+          <button class="pfa-nav-link" type="button" data-scroll-target="planning">Planning</button>
+          <button class="pfa-nav-link" type="button" data-scroll-target="uml">UML</button>
+        </nav>
+      </header>
+
+      <main>
+        <section class="pfa-section pfa-hero" id="top">
+          <div class="pfa-container pfa-hero-grid">
+            <div class="pfa-hero-copy" data-reveal>
+              <div class="pfa-eyebrow">
+                <span class="pfa-pulse"></span>
+                Cahier des charges interactif - PFA 3IIR
+              </div>
+              <h1>Application intelligente de <span class="pfa-gradient-text">gestion de club sportif</span></h1>
+              <p>
+                Une experience web moderne pour presenter le projet: gestion des membres,
+                abonnements, paiements, cours collectifs, recommandations IA et securite
+                applicative.
+              </p>
+              <div class="pfa-hero-actions">
+                <button class="pfa-btn pfa-btn-primary" type="button" data-scroll-target="projet">Explorer le projet</button>
+                <button class="pfa-btn pfa-btn-ghost" type="button" data-scroll-target="planning">Voir le deroulement</button>
+              </div>
+            </div>
+
+            <div class="pfa-hero-visual" data-parallax="0.18" data-reveal>
+              <div class="pfa-hero-media">
+                <img src="./src/assets/gym-dumbbells.webp" alt="Salle de sport moderne" />
+                <div class="pfa-hero-shade"></div>
+              </div>
+              <div class="pfa-floating-panel pfa-panel-a">
+                <strong>IA</strong>
+                <span>Programmes personnalises</span>
+              </div>
+              <div class="pfa-floating-panel pfa-panel-b">
+                <strong>REST</strong>
+                <span>Django + API structuree</span>
+              </div>
+              <div class="pfa-floating-panel pfa-panel-c">
+                <strong>Cloud</strong>
+                <span>Render / AWS</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="pfa-section" id="projet">
+          <div class="pfa-container">
+            <div class="pfa-section-head" data-reveal>
+              <span>01 - Presentation</span>
+              <h2>Un club sportif, mais avec une gestion intelligente.</h2>
+              <p>
+                Le projet repond aux difficultes de gestion manuelle: erreurs, perte de temps,
+                suivi incomplet des membres et manque d'outils adaptes aux clubs sportifs.
+              </p>
+            </div>
+            <div class="pfa-project-panel" data-reveal>
+              <div class="pfa-project-image">
+                <img src="./src/assets/gym-dumbbells.webp" alt="Materiel de musculation" />
+              </div>
+              <div class="pfa-project-content">
+                <div class="pfa-chips">
+                  <span>Filiere 3IIR</span>
+                  <span>Option IA &amp; Securite</span>
+                  <span>React.js + Django</span>
+                </div>
+                <h3>Contexte &amp; problematique</h3>
+                <p>
+                  Les clubs sportifs doivent gerer les inscriptions, les abonnements, les
+                  paiements, les cours collectifs et le suivi des membres. L'application proposee
+                  automatise ces processus afin d'ameliorer l'organisation, la rapidite et
+                  l'experience utilisateur.
+                </p>
+                <div class="pfa-chips">
+                  <span>Ayman Nakhili</span>
+                  <span>Souhail Kinana</span>
+                  <span>Encadrante: Pr. Eddaif Meriem El Batoul</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="pfa-section" id="objectifs">
+          <div class="pfa-container">
+            <div class="pfa-section-head" data-reveal>
+              <span>02 - Objectifs</span>
+              <h2>Des objectifs clairs, orientes efficacite.</h2>
+              <p>
+                L'application vise a centraliser les operations principales du club et a integrer
+                l'intelligence artificielle pour aider les membres a progresser.
+              </p>
+            </div>
+            <div class="pfa-card-grid pfa-card-grid-3">
+              <article class="pfa-tilt-card" data-reveal><div><span class="pfa-card-icon">MB</span><h3>Gestion des membres</h3><p>Creer, consulter et suivre les profils des membres du club avec leurs informations essentielles.</p></div></article>
+              <article class="pfa-tilt-card" data-reveal><div><span class="pfa-card-icon">PA</span><h3>Abonnements &amp; paiements</h3><p>Automatiser le suivi des formules, statuts de paiement et operations de reception.</p></div></article>
+              <article class="pfa-tilt-card" data-reveal><div><span class="pfa-card-icon">CR</span><h3>Cours collectifs</h3><p>Organiser les cours, gerer les presences et faciliter l'inscription des membres.</p></div></article>
+              <article class="pfa-tilt-card" data-reveal><div><span class="pfa-card-icon">IA</span><h3>Recommandation IA</h3><p>Proposer des programmes sportifs selon l'objectif, le niveau et la progression du membre.</p></div></article>
+              <article class="pfa-tilt-card" data-reveal><div><span class="pfa-card-icon">SC</span><h3>Securite applicative</h3><p>Authentification, roles, permissions, protection contre les attaques web et journalisation.</p></div></article>
+              <article class="pfa-tilt-card" data-reveal><div><span class="pfa-card-icon">CL</span><h3>Deploiement Cloud</h3><p>Prevoir un hebergement moderne sur Render ou AWS avec une architecture evolutive.</p></div></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="pfa-section" id="acteurs">
+          <div class="pfa-container">
+            <div class="pfa-section-head" data-reveal>
+              <span>03 - Acteurs</span>
+              <h2>Chaque utilisateur a son espace et ses responsabilites.</h2>
+              <p>Les roles structurent les droits d'acces et les ecrans principaux de la plateforme.</p>
+            </div>
+            <div class="pfa-card-grid pfa-card-grid-4">
+              <article class="pfa-flip-card" data-reveal><div class="pfa-flip-card-inner"><div class="pfa-flip-face"><span>AD</span><h3>Administrateur</h3><p>Survolez pour voir le role.</p></div><div class="pfa-flip-face pfa-flip-back"><h3>Gestion complete</h3><p>Supervise le systeme, les utilisateurs, les roles, les abonnements, les paiements et les statistiques.</p></div></div></article>
+              <article class="pfa-flip-card" data-reveal><div class="pfa-flip-card-inner"><div class="pfa-flip-face"><span>CO</span><h3>Coach</h3><p>Survolez pour voir le role.</p></div><div class="pfa-flip-face pfa-flip-back"><h3>Programmes &amp; cours</h3><p>Cree les programmes sportifs, suit les cours collectifs et accompagne les membres.</p></div></div></article>
+              <article class="pfa-flip-card" data-reveal><div class="pfa-flip-card-inner"><div class="pfa-flip-face"><span>RE</span><h3>Receptionniste</h3><p>Survolez pour voir le role.</p></div><div class="pfa-flip-face pfa-flip-back"><h3>Inscriptions &amp; paiements</h3><p>Gere l'accueil, les inscriptions, les abonnements et les paiements des membres.</p></div></div></article>
+              <article class="pfa-flip-card" data-reveal><div class="pfa-flip-card-inner"><div class="pfa-flip-face"><span>ME</span><h3>Membre</h3><p>Survolez pour voir le role.</p></div><div class="pfa-flip-face pfa-flip-back"><h3>Consultation &amp; inscription</h3><p>Consulte les programmes recommandes et s'inscrit aux cours collectifs disponibles.</p></div></div></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="pfa-section" id="besoins">
+          <div class="pfa-container">
+            <div class="pfa-section-head" data-reveal>
+              <span>04 - Expression des besoins</span>
+              <h2>Fonctionnel + non fonctionnel = solution complete.</h2>
+              <p>
+                La solution couvre les fonctionnalites metier du club et les criteres de qualite
+                necessaires pour une application fiable.
+              </p>
+            </div>
+            <div class="pfa-needs-layout">
+              <article class="pfa-list-card" data-reveal>
+                <h3>Besoins fonctionnels</h3>
+                <ul>
+                  <li><span>OK</span> Gestion des membres</li>
+                  <li><span>OK</span> Gestion des abonnements</li>
+                  <li><span>OK</span> Gestion des paiements</li>
+                  <li><span>OK</span> Gestion des cours collectifs</li>
+                  <li><span>OK</span> Recommandation de programmes via IA</li>
+                </ul>
+              </article>
+              <article class="pfa-list-card" data-reveal>
+                <h3>Besoins non fonctionnels</h3>
+                <ul>
+                  <li><span>OK</span> Performance et rapidite du systeme</li>
+                  <li><span>OK</span> Securite des donnees</li>
+                  <li><span>OK</span> Interface ergonomique et moderne</li>
+                  <li><span>OK</span> Compatibilite avec les navigateurs web</li>
+                  <li><span>OK</span> Experience fluide et intuitive</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="pfa-section" id="ia">
+          <div class="pfa-container">
+            <div class="pfa-section-head" data-reveal>
+              <span>05 - IA &amp; Securite</span>
+              <h2>Deux axes forts: personnalisation et confiance.</h2>
+              <p>
+                L'intelligence artificielle ameliore l'accompagnement sportif, tandis que la
+                securite protege les donnees et les acces.
+              </p>
+            </div>
+            <div class="pfa-feature-grid">
+              <article class="pfa-feature-card" data-parallax="0.12" data-reveal>
+                <img src="./src/assets/ai-visual.svg" alt="" />
+                <div><h3>Module IA</h3><p>Recommander des programmes selon l'objectif sportif, le niveau, la frequence d'entrainement et l'historique d'activite.</p></div>
+              </article>
+              <article class="pfa-feature-card" data-parallax="0.16" data-reveal>
+                <img src="./src/assets/security-visual.svg" alt="" />
+                <div><h3>Module Securite</h3><p>Authentification, roles et permissions, protection contre les attaques web et journalisation des acces.</p></div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="pfa-section" id="tech">
+          <div class="pfa-container">
+            <div class="pfa-section-head" data-reveal>
+              <span>06 - Architecture technique</span>
+              <h2>Une base technique moderne et professionnelle.</h2>
+              <p>L'architecture envisagee separe clairement l'interface, le backend, l'API, la base de donnees et le deploiement.</p>
+            </div>
+            <div class="pfa-card-grid pfa-card-grid-3">
+              <article class="pfa-tech-card" data-reveal><span>Frontend</span><h3>React.js</h3><p>Interface dynamique, composants reutilisables et experience utilisateur rapide.</p></article>
+              <article class="pfa-tech-card" data-reveal><span>Backend</span><h3>Python Django</h3><p>Logique metier robuste, gestion des utilisateurs, securite et administration.</p></article>
+              <article class="pfa-tech-card" data-reveal><span>API</span><h3>REST API</h3><p>Communication claire entre le frontend, le backend et les modules applicatifs.</p></article>
+              <article class="pfa-tech-card" data-reveal><span>Database</span><h3>MySQL</h3><p>Stockage structure des membres, abonnements, paiements, cours et presences.</p></article>
+              <article class="pfa-tech-card" data-reveal><span>Cloud</span><h3>Render / AWS</h3><p>Hebergement evolutif pour rendre l'application accessible en ligne.</p></article>
+              <article class="pfa-tech-card" data-reveal><span>Securite</span><h3>Roles &amp; permissions</h3><p>Controle des acces selon l'acteur: admin, coach, receptionniste ou membre.</p></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="pfa-section" id="planning">
+          <div class="pfa-container">
+            <div class="pfa-section-head" data-reveal>
+              <span>07 - Deroulement</span>
+              <h2>Un planning progressif jusqu'a la soutenance.</h2>
+              <p>Le projet avance par phases: comprehension du besoin, conception, developpement, validation et preparation finale.</p>
+            </div>
+            <div class="pfa-timeline" data-reveal>
+              <article class="pfa-timeline-item" data-step="1"><h3>Analyse des besoins</h3><p>Identifier les acteurs, les fonctionnalites principales et les contraintes du club sportif.</p></article>
+              <article class="pfa-timeline-item" data-step="2"><h3>Conception UML</h3><p>Formaliser le systeme avec les diagrammes: cas d'utilisation, classes, sequence et architecture.</p></article>
+              <article class="pfa-timeline-item" data-step="3"><h3>Developpement</h3><p>Construire l'application web avec React.js, Django, REST API et MySQL.</p></article>
+              <article class="pfa-timeline-item" data-step="4"><h3>Tests et validation</h3><p>Verifier les fonctionnalites, la securite, la performance et la compatibilite navigateur.</p></article>
+              <article class="pfa-timeline-item" data-step="5"><h3>Preparation de la soutenance</h3><p>Preparer la presentation, les demonstrations, les captures et les explications techniques.</p></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="pfa-section" id="uml">
+          <div class="pfa-container">
+            <div class="pfa-section-head" data-reveal>
+              <span>08 - Diagrammes UML</span>
+              <h2>Une conception visuelle avant le developpement.</h2>
+              <p>Les diagrammes UML clarifient les fonctionnalites, les classes, les scenarios et l'architecture globale du systeme.</p>
+            </div>
+            <div class="pfa-uml-grid">
+              <article class="pfa-uml-card" data-reveal><img src="./src/assets/members-visual.svg" alt="" /><div><h3>Diagramme de cas d'utilisation</h3><p>Presente les interactions entre les acteurs et les fonctionnalites du systeme.</p></div></article>
+              <article class="pfa-uml-card" data-reveal><img src="./src/assets/classes-visual.svg" alt="" /><div><h3>Diagramme de classes</h3><p>Structure les entites principales: membre, abonnement, paiement, cours et programme.</p></div></article>
+              <article class="pfa-uml-card" data-reveal><img src="./src/assets/payments-visual.svg" alt="" /><div><h3>Diagramme de sequence</h3><p>Decrit le deroulement d'un scenario comme l'inscription a un cours ou le paiement.</p></div></article>
+              <article class="pfa-uml-card" data-reveal><img src="./src/assets/security-visual.svg" alt="" /><div><h3>Architecture du systeme</h3><p>Montre la relation entre frontend, backend, API, base de donnees et cloud.</p></div></article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="pfa-footer">
+        <strong>Cahier des Charges - Projet de Fin d'Annee</strong>
+        <span>Application intelligente de gestion de club sportif - Ayman Nakhili &amp; Souhail Kinana - 3IIR</span>
+      </footer>
+    </div>
+
+    <script>
+      const sectionIds = ["projet", "acteurs", "besoins", "ia", "tech", "planning", "uml"];
+      const progress = document.getElementById("progress");
+      const glow = document.getElementById("mouseGlow");
+      const particles = document.getElementById("particles");
+      const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      for (let index = 0; index < 58; index += 1) {
+        const particle = document.createElement("span");
+        particle.className = "pfa-particle";
+        particle.style.left = Math.random() * 100 + "%";
+        particle.style.width = particle.style.height = 2 + Math.random() * 5 + "px";
+        particle.style.animationDuration = 8 + Math.random() * 13 + "s";
+        particle.style.animationDelay = -Math.random() * 16 + "s";
+        particle.style.opacity = 0.22 + Math.random() * 0.55;
+        particles.appendChild(particle);
+      }
+
+      document.querySelectorAll("[data-scroll-target]").forEach((control) => {
+        control.addEventListener("click", () => {
+          const target = document.getElementById(control.dataset.scrollTarget);
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+            }
+          });
+        },
+        { threshold: 0.16 }
+      );
+
+      document.querySelectorAll("[data-reveal]").forEach((element) => observer.observe(element));
+
+      function updateScrollState() {
+        const scrollMax = document.documentElement.scrollHeight - window.innerHeight;
+        progress.style.width = (scrollMax > 0 ? (window.scrollY / scrollMax) * 100 : 0) + "%";
+
+        let activeId = "projet";
+        sectionIds.forEach((id) => {
+          const section = document.getElementById(id);
+          if (section && section.getBoundingClientRect().top <= window.innerHeight * 0.34) {
+            activeId = id;
+          }
+        });
+
+        document.querySelectorAll(".pfa-nav-link").forEach((link) => {
+          link.classList.toggle("is-active", link.dataset.scrollTarget === activeId);
+        });
+
+        if (!prefersReducedMotion) {
+          document.querySelectorAll("[data-parallax]").forEach((element) => {
+            const speed = Number(element.dataset.parallax);
+            const rect = element.getBoundingClientRect();
+            const offset = (rect.top - window.innerHeight / 2) * speed;
+            element.style.transform = "translateY(" + -offset * 0.15 + "px)";
+          });
+        }
+      }
+
+      window.addEventListener("scroll", updateScrollState, { passive: true });
+      window.addEventListener("pointermove", (event) => {
+        if (!prefersReducedMotion) {
+          glow.style.left = event.clientX + "px";
+          glow.style.top = event.clientY + "px";
+        }
+      }, { passive: true });
+
+      document.querySelectorAll(".pfa-tilt-card").forEach((card) => {
+        card.addEventListener("pointermove", (event) => {
+          const rect = card.getBoundingClientRect();
+          const x = event.clientX - rect.left;
+          const y = event.clientY - rect.top;
+          const rotateY = (x / rect.width - 0.5) * 14;
+          const rotateX = (y / rect.height - 0.5) * -14;
+          card.style.setProperty("--mx", x + "px");
+          card.style.setProperty("--my", y + "px");
+          card.style.transform = "rotateX(" + rotateX + "deg) rotateY(" + rotateY + "deg) translateY(-8px)";
+        });
+        card.addEventListener("pointerleave", () => {
+          card.style.transform = "rotateX(0deg) rotateY(0deg) translateY(0)";
+        });
+      });
+
+      updateScrollState();
+    </script>
+    <noscript>Active JavaScript pour lancer PFA Sport IA.</noscript>
+  </body>
+</html>

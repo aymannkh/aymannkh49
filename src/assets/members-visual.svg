@@ -1,0 +1,16 @@
+<svg width="520" height="360" viewBox="0 0 520 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="360" rx="28" fill="#0D1728"/>
+  <rect x="34" y="34" width="452" height="292" rx="24" fill="#111F35" stroke="#314465"/>
+  <rect x="58" y="62" width="108" height="12" rx="6" fill="#FFB760"/>
+  <rect x="58" y="86" width="176" height="12" rx="6" fill="#314465"/>
+  <rect x="58" y="122" width="404" height="70" rx="20" fill="#0B1424"/>
+  <circle cx="98" cy="157" r="24" fill="#FFD28A"/>
+  <rect x="136" y="143" width="116" height="10" rx="5" fill="#ECF3FF"/>
+  <rect x="136" y="163" width="82" height="10" rx="5" fill="#3B4D6C"/>
+  <rect x="368" y="144" width="70" height="26" rx="13" fill="#163228"/>
+  <rect x="58" y="212" width="404" height="70" rx="20" fill="#0B1424"/>
+  <circle cx="98" cy="247" r="24" fill="#9DCAFF"/>
+  <rect x="136" y="233" width="132" height="10" rx="5" fill="#ECF3FF"/>
+  <rect x="136" y="253" width="88" height="10" rx="5" fill="#3B4D6C"/>
+  <rect x="354" y="234" width="84" height="26" rx="13" fill="#3F2F0B"/>
+</svg>
